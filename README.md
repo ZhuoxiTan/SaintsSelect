@@ -1,4 +1,4 @@
-# SaintSelect
+# SaintsSelect
 
 A new Flutter project.
 
