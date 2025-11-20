@@ -1,4 +1,4 @@
-# SaintsSelect
+# News and Update Page
 
 A new Flutter project.
 

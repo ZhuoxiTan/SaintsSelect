@@ -56,8 +56,8 @@ class _NewsPageWidgetState extends State<NewsPageWidget> {
                 mainAxisAlignment: MainAxisAlignment.spaceBetween,
                 crossAxisAlignment: CrossAxisAlignment.center,
                 children: [
-                  Image.network(
-                    'https://s3-alpha-sig.figma.com/img/e4d0/3ff1/c48e631ec6e53a04c57ec51923e23608?Expires=1762128000&Key-Pair-Id=APKAQ4GOSFWCW27IBOMQ&Signature=MbvKbGNAvnNXtn~IS9vLsZOE1oLg1CdaT~y4Wm4Uzk2cuqE-80DwPf2~AE299f8a7TLLn95TRfW7sisbKgrXLcgJeYtp9hhJ83hd4XK5XIGoMuU2gXITrnOZRLX2LzC0Zu3yhGuo38VVRUgWJnN2t1xHjkZUYxaYIVYMLW8q2qdWkI57ewF9RQmGzCUGk6B11gRPAJ~ui~UdynnXWdyfC5bpJEdmT5l5UzkE-1f6DO0pWdyEzK2HMSA41Fdi5g7I2sohxPFwh3Yym8XACZAPszgtmqLw2QrwBWZnL9WK5bph6aL0mbeuoHyy1t~K8G5bGYlNgyayehuG5Kpssv0KEw__',
+                  Image.asset(
+                    'assets/images/siena_logo.png',
                     width: 350.0,
                     height: 75.0,
                     fit: BoxFit.contain,
@@ -225,8 +225,8 @@ class _NewsPageWidgetState extends State<NewsPageWidget> {
                         children: [
                           ClipRRect(
                             borderRadius: BorderRadius.circular(8.0),
-                            child: Image.network(
-                              'https://s3-alpha-sig.figma.com/img/b805/a9d4/9113362338c15404844b4965e7449edd?Expires=1762128000&Key-Pair-Id=APKAQ4GOSFWCW27IBOMQ&Signature=FdxhgSkTUapNv7ecspG653OoE6nqJyaKFUYCG~hzRJrgu~qNPJcNqdLWgK3FTYkFuHfYXYMhQ0xG~ip8FYJtLoiUEhbzKwyQg4syK7zsFQeQ8HtsYJ8RaN69ScSE~3ncZkIp0NE9mwyd1xbWeEIlSR-NhqM-lpxLf2C2QLEOKvsuHSxxXD6XPr6fn9XvU25TAi2LZQcfTGotoJwDGJyEorAyuNQNATLC2qc2DRpNtsudHAZdbz~eQPkO7sda2Sbh9PDf0vuIXAWq-vq9y2RGBnG665Egpgzd9Y9rQ2OBNIKEtdC7ulBH53c~DqRWwGpUwrnWP5li6lDSoDCwBK9NeA__',
+                            child: Image.asset(
+                              'assets/images/hall.png',
                               width: 384.0,
                               height: 376.0,
                               fit: BoxFit.cover,
@@ -366,8 +366,8 @@ class _NewsPageWidgetState extends State<NewsPageWidget> {
                         children: [
                           ClipRRect(
                             borderRadius: BorderRadius.circular(8.0),
-                            child: Image.network(
-                              'https://s3-alpha-sig.figma.com/img/927d/825b/81895768a4697258a3773a5b0486ab5b?Expires=1762128000&Key-Pair-Id=APKAQ4GOSFWCW27IBOMQ&Signature=DIcA-Jln721NLnlZZGIPclxlZ2dgdoUs98mxVLDTvziA6nYmFvnjOaigl0M-PCuKQdSQaOYgY-V73bi6hatu4dOpYZSKEi81btNvWMsXNjfd3ZIcvUsowW2lORNK5lh-ufBJq5PPYYlW6K7ozrJTY914kzKAGF8uxTytny2cTmRisxER28WW0BL9gUkV248G92MWVUDVe4YGpsKufith6LIFSlrlHpQ-vyhvcK3h0TGNNFZFqc1QtD~zq13NoKE55cM00hK0EjuWHSdgfKzSS-lXTkWB52I28LkZtZFP7L3z3o0PRuafJMSspvf3nKQBqMcIgnozsiojdLc94nYm4A__',
+                            child: Image.asset(
+                              'assets/images/Housing_selection.png',
                               width: 384.0,
                               height: 376.0,
                               fit: BoxFit.cover,
